@@ -1,0 +1,5 @@
+# GitHub Actions 编译目标列表（适配 v0.50 主板 + nice!nano v2）
+include:
+  - board: nice_nano_v2
+    shield: seagull_mx
+    artifact-name: seagull_mx_v0.50_nice_nano_v2
