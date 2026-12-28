@@ -1,0 +1,6 @@
+if SHIELD_SEAGULL_MX
+
+config ZMK_KEYBOARD_NAME
+    default "Seagull MX"
+
+endif
