@@ -1,9 +1,0 @@
-file_format: "1"
-id: seagull_mx
-name: Seagull MX
-type: shield
-url: https://github.com/zmkfirmware/zmk
-requires: [pro_micro]
-features:
-  - keys
-  - encoder
